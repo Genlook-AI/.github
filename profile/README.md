@@ -26,7 +26,7 @@ GenLook is designed exclusively for the Shopify ecosystem:
 
 ## 🔗 Connect
 
-- [**Shopify App Store**](https://apps.shopify.com/genlook-virtual-try-on)
+- [**GenLook: AI Virtual Try On on the Shopify App Store**](https://apps.shopify.com/genlook-virtual-try-on?utm_source=github)
 - [**Website**](https://genlook.app)
 
 ---
